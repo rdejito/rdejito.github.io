@@ -952,21 +952,6 @@ header {
   box-shadow: 0 0 0 4px rgba(95, 168, 168, 0.14);
 }
 
-.experience #oratory,
-.experience #photography {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 26px;
-}
-
-.experience .item .cert-icons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 0;
-}
-
 .educ-levels {
   display: flex;
   flex-direction: column;
@@ -1284,12 +1269,6 @@ header {
   .tech-groups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .experience #oratory,
-  .experience #photography {
-    flex-direction: row;
-    align-items: center;
-  }
 }
 
 @media (max-width: 768px) {
@@ -1381,12 +1360,6 @@ header {
 
   .tech-groups {
     grid-template-columns: 1fr;
-  }
-
-  .experience #oratory,
-  .experience #photography {
-    flex-direction: column;
-    align-items: flex-start;
   }
 
   .site-footer {
